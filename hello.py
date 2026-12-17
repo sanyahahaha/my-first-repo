@@ -16,3 +16,12 @@ def is_prime(n):
 
 primes = [n for n in range(1, 21) if is_prime(n)]
 print("Primes from 1 to 20:", primes)
+
+
+def fib(n):
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+
+print("First 10 Fibonacci numbers:", [fib(i) for i in range(10)])
