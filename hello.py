@@ -1,5 +1,5 @@
 name = input("What is your name? ")
-print("Hi " + name + ", welcome to Python");
+print("Hey " + name + ", glad you're here!")
 
 
 for i in range (1,6):
