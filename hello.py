@@ -25,3 +25,13 @@ def fib(n):
     return a
 
 print("First 10 Fibonacci numbers:", [fib(i) for i in range(10)])
+
+
+
+def gcd(a, b):
+    while b != 0:
+        a, b = b, a % b
+    return a
+
+print("gcd(48, 18) =", gcd(48, 18))
+
